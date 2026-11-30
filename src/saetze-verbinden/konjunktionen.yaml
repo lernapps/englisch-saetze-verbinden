@@ -34,7 +34,7 @@ blocks:
       - type: text
         text: "**Das kannst du danach:** Du machst aus zwei kurzen Sätzen einen langen, mit and, but, or, because, so oder when. Du weißt, welche Karte wozu passt."
       - type: text
-        text: Einfache Wörter wie read, play oder go kennst du schon. Diese Wörter sind neu auf dem Poster.
+        text: Einfache Wörter wie read, play oder go kennst du schon. Diese Wörter sind neu auf dem Klassenzimmer-Poster, das Wörter und Formen sammelt.
       - type: vocabulary
         caption: Klassenzimmer-Poster · Neue Wörter
         languages: { source: de, target: en }
@@ -69,6 +69,12 @@ blocks:
     blocks:
       - type: text
         text: "Ein **Streifen** ist ein ganzer Satz mit einem Subjekt und einem Verb. Eine **Verbindungskarte** hängt zwei Streifen aneinander. Jede Karte sagt, wie die zwei Streifen zusammengehören. Die Streifen bleiben ganze Sätze: Hinter der Karte kommt wieder ein Subjekt. Denke an das -s: Bei he, she und it endet das Verb auf -s, zum Beispiel reads, sees und goes."
+      - type: figure
+        image: images/satzstreifen-streifen.svg
+        alt: "Drei weiße Streifen untereinander. Auf dem ersten steht „I play football every day.“, auf dem zweiten „Ellie plays football on Saturday.“ und auf dem dritten „We will win tomorrow.“ Rechts daneben stehen kleine Hinweise: ich, sie mit -s und will."
+        caption: Ein Satz, ein Streifen. Jeder Streifen hat ein Subjekt und ein Verb.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
       - type: figure
         image: images/satzstreifen-konjunktionen.svg
         alt: "Oben ein Satz aus drei Teilen: ein weißer Streifen „Ellie is tired.“, eine orange Karte „so“ und ein weißer Streifen „she goes to bed early.“ Darunter sechs bunte Karten mit ihrer Bedeutung: and und, but aber, or oder, because weil, so deshalb, when wenn."
